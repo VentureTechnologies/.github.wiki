@@ -10,11 +10,11 @@ Lo primero que debes hacer es ejecutar directamente el archivo odoo-bin como she
 
 Desglosando el comando:
 
-    ./odoo-bin: Es el ejecutable principal de Odoo.
+* ./odoo-bin: Es el ejecutable principal de Odoo.
 
-    -c /etc/odoo/odoo.conf: Especifica la ruta a tu archivo de configuración de Odoo. ¡Asegúrate de que esta ruta sea correcta para tu instalación!
+* -c /etc/odoo/odoo.conf: Especifica la ruta a tu archivo de configuración de Odoo. ¡Asegúrate de que esta ruta sea correcta para tu instalación!
 
-    -d <nombre_de_tu_base_de_datos>: Indica la base de datos de Odoo sobre la que quieres operar.
+* -d <nombre_de_tu_base_de_datos>: Indica la base de datos de Odoo sobre la que quieres operar.
 
 Una vez que haya ejectuado este comando, veras que odoo esta corriendo y además se habilita una consola de python en la cual puedes ejecutar cualquier método o función de odoo. 
 
@@ -29,8 +29,8 @@ Finalmente, ejecutamos el metodo button_immediate_uninstall() de la siguiente fo
 
 `self.env['ir.module.module'].search([('name','=','crm')]).button_immediate_uninstall()`
 
-💡 Tip: Asegúrate de hacer una copia de seguridad de tu base de datos antes de realizar cualquier cambio significativo, ¡más vale prevenir!
 
-¿Te fue útil este #OdooTip? ¡Síguenos para más contenido técnico y soluciones para tu negocio!
+> 💡 Tip: Asegúrate de hacer una copia de seguridad de tu base de datos antes de realizar cualquier cambio significativo, ¡más vale prevenir!
 
-#Odoo #Odoo18 #LineadeComandos #AdministracionDeSistemas #DesarrolloWeb #ERP #VentureTechnology #TecnologiaParaNegocios #Desinstalacion #Productividad #PYMESCR
+
+
