@@ -1,3 +1,5 @@
+> 💡 Tip: Asegúrate de hacer una copia de seguridad de tu base de datos antes de realizar cualquier cambio significativo, ¡más vale prevenir!
+
 ¿Necesitas desinstalar un módulo de Odoo y solo tienes acceso a la linea de comandos? Entonces ¡este tip es para ti!
 
 Desinstalar un módulo por consola es útil para limpiar tu base de datos o corregir configuraciones, especialmente en entornos de desarrollo o si sabes exactamente lo que buscas.
@@ -30,7 +32,6 @@ Finalmente, ejecutamos el metodo button_immediate_uninstall() de la siguiente fo
 `self.env['ir.module.module'].search([('name','=','crm')]).button_immediate_uninstall()`
 
 
-> 💡 Tip: Asegúrate de hacer una copia de seguridad de tu base de datos antes de realizar cualquier cambio significativo, ¡más vale prevenir!
 
 
 
