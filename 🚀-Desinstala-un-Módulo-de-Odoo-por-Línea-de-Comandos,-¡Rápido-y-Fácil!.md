@@ -31,6 +31,8 @@ Finalmente, ejecutamos el metodo button_immediate_uninstall() de la siguiente fo
 
 `self.env['ir.module.module'].search([('name','=','crm')]).button_immediate_uninstall()`
 
+Y listo, asi de fácil puedes desintalar un módulo de Odoo desde la línea de comandos.
+
 
 
 
